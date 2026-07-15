@@ -1,0 +1,73 @@
+{
+  "platform": "nextjs",
+  "code": {
+    "lang": "ts",
+    "scheme": "blackbox",
+    "reactRuntime": "classic"
+  },
+  "style": {
+    "scheme": "css-modules",
+    "defaultStyleCssFilePath": "plasmic/plasmic__default_style.css"
+  },
+  "images": {
+    "scheme": "public-files",
+    "publicDir": "../public",
+    "publicUrlPrefix": "/"
+  },
+  "tokens": {
+    "scheme": "theo",
+    "tokensFilePath": "plasmic-tokens.theo.json"
+  },
+  "srcDir": "components",
+  "defaultPlasmicDir": "./plasmic",
+  "projects": [
+    {
+      "projectId": "5ZtnypMovRHeeP3YTdPCYL",
+      "projectApiToken": "0x2oaZDyY9ZbK8M5uTKBxMTlvHIFYBagQtihem6BKwmMA3EUYcE3n6qjn4BLbUTx7vulkDlmoEDpHkqA",
+      "projectName": "[Library] Tailwind 3.4 Color Tokens",
+      "version": "latest",
+      "cssFilePath": "plasmic/library_tailwind_3_4_color_tokens/plasmic.css",
+      "components": [],
+      "icons": [],
+      "images": [],
+      "indirect": false,
+      "globalContextsFilePath": "",
+      "splitsProviderFilePath": "",
+      "styleTokensProviderFilePath": "plasmic/library_tailwind_3_4_color_tokens/PlasmicStyleTokensProvider.tsx",
+      "dataTokensFilePath": "",
+      "projectModuleFilePath": "plasmic/library_tailwind_3_4_color_tokens/plasmic.tsx",
+      "codeComponents": [
+        {
+          "id": "vo5pW2Cq7_Im",
+          "name": "PlasmicHead",
+          "displayName": "hostless-plasmic-head",
+          "componentImportPath": "@plasmicapp/react-web"
+        },
+        {
+          "id": "5Yx7dsOC4vrj",
+          "name": "Fetcher",
+          "displayName": "plasmic-data-source-fetcher",
+          "componentImportPath": "@plasmicapp/react-web/lib/data-sources"
+        }
+      ],
+      "customFunctions": []
+    }
+  ],
+  "globalVariants": {
+    "variantGroups": [
+      {
+        "id": "CQH1yWTrsJfR",
+        "name": "Screen",
+        "projectId": "5ZtnypMovRHeeP3YTdPCYL",
+        "contextFilePath": "plasmic/library_tailwind_3_4_color_tokens/PlasmicGlobalVariant__Screen.tsx"
+      }
+    ]
+  },
+  "wrapPagesWithGlobalContexts": true,
+  "preserveJsImportExtensions": false,
+  "nextjsConfig": {
+    "pagesDir": "../pages"
+  },
+  "cliVersion": "0.1.366",
+  "$schema": "https://unpkg.com/@plasmicapp/cli@0.1.366/dist/plasmic.schema.json"
+}

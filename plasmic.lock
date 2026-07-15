@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "projectId": "5ZtnypMovRHeeP3YTdPCYL",
+      "version": "latest",
+      "dependencies": {},
+      "lang": "ts",
+      "fileLocks": [
+        {
+          "type": "globalVariant",
+          "assetId": "CQH1yWTrsJfR",
+          "checksum": "8b00ffe6adc572be0db410727b2540de"
+        },
+        {
+          "assetId": "5ZtnypMovRHeeP3YTdPCYL",
+          "type": "projectCss",
+          "checksum": "917c4796b26ac18d818438cb12d03553"
+        },
+        {
+          "assetId": "5ZtnypMovRHeeP3YTdPCYL",
+          "checksum": "95e63322afd4e8145d852a0e912d3696",
+          "type": "projectModule"
+        },
+        {
+          "assetId": "5ZtnypMovRHeeP3YTdPCYL",
+          "checksum": "9383c4233df7866fbf08e7f1876097b6",
+          "type": "styleTokensProvider"
+        }
+      ],
+      "codegenVersion": "0.0.3"
+    }
+  ],
+  "cliVersion": "0.1.366"
+}
